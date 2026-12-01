@@ -24,7 +24,7 @@ The repo holds one company brain template, Company OS, and the spaces, pages and
 
 ### Pages and skills
 
-Each one is a single page or skill. For a page, your agent writes the first version from your tools, and refreshes it when you ask.
+Each one adds a page, such as the weekly update or one page per launch, or a skill. For a page, your agent writes the first version from your tools, and refreshes it when you ask.
 
 | Template | What it is for |
 |---|---|
