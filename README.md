@@ -6,7 +6,7 @@ These are Palette's company brain templates: folders of plain Markdown that give
 
 A company brain built from them is a source of truth your team owns: plain files outside any AI vendor, kept current by your team and its agents under rules the team sets.
 
-Every template works with any AI agent that reads files, such as Claude Code, Codex, Gemini CLI and Mistral Vibe. In [Palette](https://palette.team), the Templates page installs them for you.
+Every template works with any AI agent that reads files, such as Claude Code, Codex, Gemini CLI and Mistral Vibe. In [Palette](https://palette.team), a new workspace starts with Company OS, and the Templates page adds the spaces, pages and skills.
 
 ## What is in this repo?
 
@@ -41,7 +41,7 @@ Each one is a single page or skill. Your agent writes the first version from you
 | [Competitor watch](artifacts/competitor-watch/) | What the competitors did this week, with a profile per competitor |
 | [Content calendar](artifacts/content-calendar/) | What goes out, when, on which channel and in what state |
 | [Marketing scoreboard](artifacts/marketing-scoreboard/) | Signups, leads, visits and paying teams against the year goal |
-| [Workspace heal](artifacts/workspace-heal/) | A skill that checks the workspace for broken links and unfinished pages, and makes the safe fixes when you ask |
+| [Workspace heal](artifacts/workspace-heal/) ([its page](https://palette.team/marketplace/workspace-heal)) | A skill that checks the workspace for broken links and unfinished pages, and makes the safe fixes when you ask |
 
 ### Earlier versions
 
@@ -72,12 +72,12 @@ The full tree is in [`starters/company-os-core/_install/`](starters/company-os-c
 Copy the files and open them in your agent. Nothing needs installing.
 
 1. **Start with Company OS.** Copy the contents of [`starters/company-os-core/_install/`](starters/company-os-core/_install/) into a new folder, open the folder in your agent, and ask it to follow `SETUP.md`. `AGENTS.md` holds the rules every agent shares. `CLAUDE.md`, `GEMINI.md` and `.vibe/AGENTS.md` point Claude Code, Gemini CLI and Mistral Vibe to it, and Codex reads `AGENTS.md` directly.
-2. **Add a space.** Copy a space's `_install/` folder to `spaces/<folder>/` in your workspace. Then give your agent the space's `_scaffold/setup.md` and ask it to follow it.
-3. **Add a page or a skill.** Copy its `_install/` folder into the folder where it belongs, and ask your agent to run the process it brings. A skill goes to the root of the workspace, so it lands in `.claude/skills/`.
+2. **Add a space.** Copy the contents of a space's `_install/` folder, hidden files included, into `spaces/<folder>/` in your workspace. Then give your agent the space's `_scaffold/setup.md` and ask it to follow it.
+3. **Add a page or a skill.** Copy the contents of its `_install/` folder, hidden files included, into the folder where it belongs, and ask your agent to run the process it brings. A skill's contents go to the root of the workspace, so the skill lands in `.claude/skills/`.
 
 ## How do the templates work in Palette?
 
-[Palette](https://palette.team) is the company brain for your team and its agents. The Palette app shows these templates on its Templates page and installs one with a click. Before it adds a space or a page to a workspace, it takes a checkpoint, so you can undo, and a session fits the template to the workspace.
+[Palette](https://palette.team) is the company brain for your team and its agents. When you create a workspace in the Palette app, it starts with Company OS. The app's Templates page shows the spaces, pages and skills, and adds one with a click. Before it adds a space or a page to a workspace, it takes a checkpoint, so you can undo, and a session fits the template to the workspace.
 
 To start, go to [palette.team/get-started](https://palette.team/get-started).
 
@@ -86,7 +86,7 @@ To start, go to [palette.team/get-started](https://palette.team/get-started).
 - **One folder of Markdown.** People and agents read the same files, so what one person settles is there for the next one.
 - **Rules in `AGENTS.md`.** Each workspace and each space says how agents work there.
 - **Memory in `lessons.md` and `log.md`.** Every level keeps what was learned and what was decided.
-- **Nothing saves without a yes.** Agents show what they changed, and write it after someone on the team agrees.
+- **Drafts wait for a yes.** Agents show a draft or an import first, and write it after someone on the team agrees. Pages written from imported material stay marked as not confirmed until someone checks them.
 - **Links, not copies.** A space reads the company, people, customer and project pages instead of copying them, so each fact lives in one place.
 
 ## Licence
