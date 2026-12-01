@@ -41,7 +41,7 @@ Most of your company's knowledge is already text. The trick isn't making *more* 
 
 ## Quick start
 
-1. **Copy this folder** into your workspace (Google Drive, a repo, wherever your team keeps files).
+1. **Copy this folder** into your workspace (a space, a repo, wherever your team keeps files).
 2. **Open it** in [Palette Desktop](https://palette.team) (best) — or any coding agent (Claude Code, Cursor, Codex, Gemini CLI, …).
 3. **Say "set me up"** (or run `/onboard`). The agent notices the OS is still a blank template and walks you through it — you won't fill files by hand.
 4. **Give it something to work from** (least effort first):
