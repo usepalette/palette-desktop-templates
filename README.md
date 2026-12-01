@@ -4,9 +4,13 @@
 
 These are Palette's company brain templates: folders of plain Markdown that give a company brain its structure. Company OS is our company brain template. The spaces and pages below build on it, one area of work at a time.
 
+A company brain built from them is a source of truth your team owns: plain files outside any AI vendor, kept current by your team and its agents under rules the team sets.
+
 Every template works with any AI agent that reads files, such as Claude Code, Codex, Gemini CLI and Mistral Vibe. In [Palette](https://palette.team), the Templates page installs them for you.
 
 ## What is in this repo?
+
+The repo holds one company brain template, Company OS, and the spaces, pages and skills that build on it.
 
 | Template | What it is for | In this repo | On palette.team |
 |---|---|---|---|
@@ -20,7 +24,7 @@ Every template works with any AI agent that reads files, such as Claude Code, Co
 
 ### Pages and skills
 
-Each one is a single page or skill that your agent keeps up to date from your tools.
+Each one is a single page or skill. Your agent writes the first version from your tools, and refreshes it when you ask.
 
 | Template | What it is for |
 |---|---|
@@ -39,6 +43,26 @@ Each one is a single page or skill that your agent keeps up to date from your to
 | [Marketing scoreboard](artifacts/marketing-scoreboard/) | Signups, leads, visits and paying teams against the year goal |
 | [Workspace heal](artifacts/workspace-heal/) | A skill that checks the workspace for broken links and unfinished pages, and fixes what is safe |
 
+## What does the Company OS folder structure look like?
+
+Company OS gives the whole company one folder, with a folder each for the company, its people, its areas of work, its customers and its projects.
+
+```
+company/      who you are: the company, brand, products, market, shared formats
+people/       one folder per person
+spaces/       one folder per area of work, such as go-to-market, product or design
+customers/    one folder per customer, client or account
+projects/     one folder per project
+README.md     the map of the workspace
+AGENTS.md     how agents work here, with CLAUDE.md and GEMINI.md pointing to it
+SETUP.md      the first session's steps, deleted when setup is done
+.agents/      file conventions and one page per command
+lessons.md    what to do differently next time
+log.md        what happened, and what was decided
+```
+
+The full tree is in [`starters/company-os-core/_install/`](starters/company-os-core/_install/).
+
 ## How do I use a template with Claude Code, Codex, Gemini CLI or Mistral Vibe?
 
 Copy the files and open them in your agent. Nothing needs installing.
@@ -51,11 +75,14 @@ Copy the files and open them in your agent. Nothing needs installing.
 
 [Palette](https://palette.team) is the company brain for your team and its agents. The Palette app shows these templates on its Templates page and installs one with a click. Before it adds a space or a page to a workspace, it takes a checkpoint, so you can undo, and a session fits the template to the workspace.
 
+To start, go to [palette.team/get-started](https://palette.team/get-started).
+
 ## How is a company brain built from these files?
 
 - **One folder of Markdown.** People and agents read the same files, so what one person settles is there for the next one.
 - **Rules in `AGENTS.md`.** Each workspace and each space says how agents work there.
 - **Memory in `lessons.md` and `log.md`.** Every level keeps what was learned and what was decided.
+- **Nothing saves without a yes.** Agents show what they changed, and write it after someone on the team agrees.
 - **Links, not copies.** A space reads the company, people, customer and project pages instead of copying them, so each fact lives in one place.
 
 ## Licence
