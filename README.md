@@ -58,6 +58,10 @@ Copy the files and open them in your agent. Nothing needs installing.
 - **Memory in `lessons.md` and `log.md`.** Every level keeps what was learned and what was decided.
 - **Links, not copies.** A space reads the company, people, customer and project pages instead of copying them, so each fact lives in one place.
 
+## Licence
+
+Every template is free to use, copy and change under the [MIT licence](LICENSE).
+
 ## Contributing
 
 The catalog is curated. Read [`CONTRIBUTING.md`](CONTRIBUTING.md) and [`GUIDELINES.md`](GUIDELINES.md) before you open an issue or a pull request.
