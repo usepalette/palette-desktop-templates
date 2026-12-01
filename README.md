@@ -24,7 +24,7 @@ The repo holds one company brain template, Company OS, and the spaces, pages and
 
 ### Pages and skills
 
-Each one is a single page or skill. Your agent writes the first version from your tools, and refreshes it when you ask.
+Each one is a single page or skill. For a page, your agent writes the first version from your tools, and refreshes it when you ask.
 
 | Template | What it is for |
 |---|---|
@@ -69,15 +69,15 @@ The full tree is in [`starters/company-os-core/_install/`](starters/company-os-c
 
 ## How do I use a template with Claude Code, Codex, Gemini CLI or Mistral Vibe?
 
-Copy the files and open them in your agent. You don't need an app or a package for this.
+Copy the files and open them in your agent. You don't need an app or a package for this. Copy into a place that doesn't hold the template yet: a copied file replaces any file with the same name, such as a page your team already filled in.
 
 1. **Start with Company OS.** Copy the contents of [`starters/company-os-core/_install/`](starters/company-os-core/_install/) into a new folder, open the folder in your agent, and ask it to follow `SETUP.md`. `AGENTS.md` holds the rules every agent shares. `CLAUDE.md`, `GEMINI.md` and `.vibe/AGENTS.md` point Claude Code, Gemini CLI and Mistral Vibe to it, and Codex reads `AGENTS.md` directly.
-2. **Add a space.** Copy the contents of a space's `_install/` folder, hidden files included, into a new `spaces/<folder>/` in your workspace. If that folder already exists, keep a copy first, because the template's `lessons.md` and `log.md` replace the ones there. Then give your agent the space's `_scaffold/setup.md` and ask it to follow it. It registers the space and fills in the owner and the dates.
+2. **Add a space.** Copy the contents of a space's `_install/` folder, hidden files included, into a new `spaces/<folder>/` in your workspace. Then give your agent the space's `_scaffold/setup.md` and ask it to follow it. It registers the space and fills in the owner and the dates.
 3. **Add a page or a skill.** Copy the contents of its `_install/` folder, hidden files included. A page goes into the folder where it belongs. A skill goes to the root of the workspace, so it lands in `.claude/skills/`. Then ask your agent to finish the install as [How each type installs](GUIDELINES.md#how-each-type-installs) describes. For a page, that means filling in the owner and the dates, adding the process to `processes/README.md` and running it once.
 
 ## How do the templates work in Palette?
 
-[Palette](https://palette.team) is the company brain for your team and its agents. When you create a workspace in the Palette app, it starts with Company OS. The app's Templates page shows the spaces, pages and skills. When you pick one, the app takes a checkpoint, so you can undo, copies the template in, and starts a session that fits it to the workspace. For a page, you pick its folder first. When the session is done, click **Save to workspace**, so the change reaches your team.
+[Palette](https://palette.team) is the company brain for your team and its agents. When you create a workspace in the Palette app, it starts with Company OS. The app's Templates page shows the spaces, pages and skills. When you pick one, the app takes a checkpoint, so you can undo, and a session sets the template up in the workspace. When the session is done, click **Save to workspace**, so the change reaches your team.
 
 To start, go to [palette.team/get-started](https://palette.team/get-started).
 
