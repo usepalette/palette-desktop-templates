@@ -31,6 +31,6 @@ A starter has no `_scaffold/` and no `preview.html`.
 
 ## Starters
 
-| Starter | What it is |
-|---|---|
-| [Company OS Core](company-os-core/README.md) | The whole company: the company itself, people, spaces, customers and projects |
+| Starter | What it is | On palette.team |
+|---|---|---|
+| [Company OS Core](company-os-core/README.md) | The whole company: the company itself, people, spaces, customers and projects | [Company OS](https://palette.team/marketplace/company-os) |
