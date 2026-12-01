@@ -41,7 +41,7 @@ Each one is a single page or skill. Your agent writes the first version from you
 | [Competitor watch](artifacts/competitor-watch/) | What the competitors did this week, with a profile per competitor |
 | [Content calendar](artifacts/content-calendar/) | What goes out, when, on which channel and in what state |
 | [Marketing scoreboard](artifacts/marketing-scoreboard/) | Signups, leads, visits and paying teams against the year goal |
-| [Workspace heal](artifacts/workspace-heal/) | A skill that checks the workspace for broken links and unfinished pages, and fixes what is safe |
+| [Workspace heal](artifacts/workspace-heal/) | A skill that checks the workspace for broken links and unfinished pages, and makes the safe fixes when you ask |
 
 ### Earlier versions
 
