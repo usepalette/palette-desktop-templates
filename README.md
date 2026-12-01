@@ -43,6 +43,10 @@ Each one is a single page or skill. Your agent writes the first version from you
 | [Marketing scoreboard](artifacts/marketing-scoreboard/) | Signups, leads, visits and paying teams against the year goal |
 | [Workspace heal](artifacts/workspace-heal/) | A skill that checks the workspace for broken links and unfinished pages, and fixes what is safe |
 
+### Earlier versions
+
+The folders at the top of the repo, such as [`company-os/`](company-os/), [`gtm-os/`](gtm-os/) and [`product-os/`](product-os/), hold the earlier versions that older releases of the Palette app install. Two templates are only there for now: [Competitor Analysis](competitor-analysis/) ([its page](https://palette.team/marketplace/competitor-analysis)) and [Presentations](presentations/) ([its page](https://palette.team/marketplace/presentations)).
+
 ## What does the Company OS folder structure look like?
 
 Company OS gives the whole company one folder, with a folder each for the company, its people, its areas of work, its customers and its projects.

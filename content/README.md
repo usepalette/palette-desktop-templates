@@ -1,5 +1,7 @@
 # Content
 
+> Content is one of Palette's company brain templates. The latest version is in [`spaces/content`](https://github.com/usepalette/palette-desktop-templates/tree/main/spaces/content), and its page is [Content on palette.team](https://palette.team/marketplace/content).
+
 A home for the writing you ship, including blog posts, LinkedIn posts,
 newsletters, pitches, and website copy. Draft in Markdown, refine the work
 against your team's playbook and voice, plan distribution, and keep a clear

@@ -1,5 +1,7 @@
 # Accounts
 
+> Accounts is one of Palette's company brain templates. The latest version is in [`spaces/accounts`](https://github.com/usepalette/palette-desktop-templates/tree/main/spaces/accounts), and its page is [Accounts on palette.team](https://palette.team/marketplace/accounts).
+
 Working memory for the companies you're actively engaged with. Keep the
 context that does not fit neatly into a CRM field, including your strategy,
 meeting takeaways, customer priorities, internal dynamics, and next steps.

@@ -1,5 +1,7 @@
 # Product OS
 
+> Product OS is one of Palette's company brain templates. The latest version is in [`spaces/product`](https://github.com/usepalette/palette-desktop-templates/tree/main/spaces/product), and its page is [Product OS on palette.team](https://palette.team/marketplace/product-os).
+
 Your product work as a file system: one folder of markdown for user signal, discovery, strategy,
 specs, competitors, and team input.
 

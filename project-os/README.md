@@ -1,5 +1,7 @@
 # Project OS
 
+> Project OS is one of Palette's company brain templates. The latest version is in [`spaces/project`](https://github.com/usepalette/palette-desktop-templates/tree/main/spaces/project), and its page is [Project OS on palette.team](https://palette.team/marketplace/project-os).
+
 One project as a file system — the context, decisions, meetings, research, design, and deliverables for a single engagement, in one folder your whole team, your client, *and* every AI agent work from. Plain markdown, plus a live status **dashboard** generated straight from your files.
 
 Built for teams running one project or client engagement with AI agents — agencies, consultancies, and internal project teams.

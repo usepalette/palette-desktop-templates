@@ -1,5 +1,7 @@
 # GTM OS
 
+> GTM OS is one of Palette's company brain templates. The latest version is in [`spaces/gtm`](https://github.com/usepalette/palette-desktop-templates/tree/main/spaces/gtm), and its page is [GTM OS on palette.team](https://palette.team/marketplace/gtm-os).
+
 Your go-to-market as a file system: one folder of markdown for your brand, market, strategy,
 playbooks, accounts, team context, and active work.
 

@@ -1,5 +1,7 @@
 # Workspace Heal
 
+> Workspace Heal is one of Palette's company brain templates. The latest version is in [`artifacts/workspace-heal`](https://github.com/usepalette/palette-desktop-templates/tree/main/artifacts/workspace-heal), and its page is [Workspace Heal on palette.team](https://palette.team/marketplace/workspace-heal).
+
 Find the small structural problems that make a workspace harder for people and
 agents to trust.
 
