@@ -14,6 +14,10 @@ A workspace for the whole company: who you are, your people, your areas of work,
 
 People and agents read the same files, so what one person settles is there for the next one.
 
+## What is a company OS, and how does it start a company brain?
+
+A company OS is one shared folder for how a company works, written so people and AI agents work from the same context. This template is a starting structure for a company brain. Fill it with your documents, decisions, instructions and skills.
+
 ## What you get
 
 - **The company on one page**, with how you work, your tools, a glossary, your brand, your products and your market, each in its own small file.

@@ -1,5 +1,7 @@
 # Presentations
 
+> Presentations is one of Palette's company brain templates. Its page is [Presentations on palette.team](https://palette.team/marketplace/presentations). [All the templates](https://github.com/usepalette/palette-desktop-templates#readme) are listed in the catalog.
+
 Go from a rough idea to a finished deck without leaving your editor. Draft a
 sales pitch, product review, team update, or conference talk in Markdown, then
 generate a self-contained HTML presentation and keep a record of what you

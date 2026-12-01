@@ -1,5 +1,7 @@
 # Company OS
 
+> Company OS is Palette's company brain template. The latest version is in [`starters/company-os-core`](https://github.com/usepalette/palette-desktop-templates/tree/main/starters/company-os-core), and its page is [Company OS on palette.team](https://palette.team/marketplace/company-os).
+
 Your whole company as a file system: one folder of markdown for how the company works and what
 is active across accounts, GTM, product, engineering, operations, and people.
 

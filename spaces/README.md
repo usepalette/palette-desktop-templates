@@ -44,11 +44,11 @@ A space needs `spaces/README.md` in the workspace. Without it, the card says so 
 
 ## Spaces
 
-| Space | Category | What it is |
-|---|---|---|
-| [Product](product/README.md) | Product | What users say, the open questions, the strategy and the specs, each linked to its evidence |
-| [Design](design/README.md) | Design | The design team's principles, rules, process and design system |
-| [GTM](gtm/README.md) | Marketing | The go-to-market strategy and sales story, the playbooks for selling, content and launches, and a launch kit |
-| [Content](content/README.md) | Marketing | Every piece the company ships, from the first draft to the published link, with the playbook and the voice check |
-| [Accounts](accounts/README.md) | Sales | How the team works its accounts: the sales approach, call prep, account health and reviews |
-| [Project](project/README.md) | Team | How the team runs its projects: starting one, recording its decisions, the ways of working and the formats |
+| Space | Category | What it is | On palette.team |
+|---|---|---|---|
+| [Product](product/README.md) | Product | What users say, the open questions, the strategy and the specs, each linked to its evidence | [Product OS](https://palette.team/marketplace/product-os) |
+| [Design](design/README.md) | Design | The design team's principles, rules, process and design system | |
+| [GTM](gtm/README.md) | Marketing | The go-to-market strategy and sales story, the playbooks for selling, content and launches, and a launch kit | [GTM OS](https://palette.team/marketplace/gtm-os) |
+| [Content](content/README.md) | Marketing | Every piece the company ships, from the first draft to the published link, with the playbook and the voice check | [Content](https://palette.team/marketplace/content) |
+| [Accounts](accounts/README.md) | Sales | How the team works its accounts: the sales approach, call prep, account health and reviews | [Accounts](https://palette.team/marketplace/accounts) |
+| [Project](project/README.md) | Team | How the team runs its projects: starting one, recording its decisions, the ways of working and the formats | [Project OS](https://palette.team/marketplace/project-os) |

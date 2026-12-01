@@ -9,7 +9,7 @@ edit_policy: everyone
 
 # [Company] OS
 
-Your company's operating system: a Google Drive-backed, AI-readable workspace where the whole company's knowledge, active work, and processes live — across every space.
+Your company's operating system: an AI-readable workspace where the whole company's knowledge, active work, and processes live — across every space.
 
 You work with the team here as a teammate who understands the business context, not as a personal assistant. Whatever space you're in, help get real work done.
 
@@ -116,7 +116,7 @@ Everything above is the every-session contract; this section is look-it-up refer
   - **Two tiers of frontmatter.** Folder READMEs and substantial standalone docs carry the full block above. Small leaf files (a single feedback note, one meeting) need only `type` plus whatever their doc-class already uses. Don't force `owner`/`edit_policy` onto every tiny file.
 - **`read_when` (optional).** On hub docs, a list of situations when to open the doc (e.g. `read_when: [You're writing customer-facing copy]`) — complements `type` (what it *is*) with *when* to read it.
 - **Stamp every edit.** When you change a file, update `last_updated` and `last_updated_by` (the person you're working for, not you the agent). Git is the ground truth for history; frontmatter is the friendly surface.
-- **`edit_policy` is a soft, agent-respected rule — not a hard lock.** `owner-only` = don't edit unless you're acting for the `owner`; ask first. `team` = teammates may edit. `everyone` = open. Real access limits come from Google Drive permissions, not this field.
+- **`edit_policy` is a soft, agent-respected rule — not a hard lock.** `owner-only` = don't edit unless you're acting for the `owner`; ask first. `team` = teammates may edit. `everyone` = open. Real access limits come from the permissions on where the files are stored, not this field.
 - **Naming:** folder and file names in `kebab-case`. Dates are always absolute (`YYYY-MM-DD`), never relative. Dated files use `YYYY-MM-DD-slug`.
 - **Link across the OS.** Use normal markdown links to connect related docs — an account brief can link to a competitor profile in `product/`, a painpoint, a person. Links turn the OS from a folder tree into a knowledge graph. Prefer linking to duplicating.
 - **Archived docs** get a "tombstone" so nothing looks live when it isn't:

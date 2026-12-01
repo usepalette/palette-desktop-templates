@@ -41,7 +41,7 @@ This template fixes that with something boringly simple: **a folder of markdown,
 
 ## Quick start
 
-1. **Copy this folder** into your workspace (Google Drive, a repo, wherever your team keeps files) and rename it for your project.
+1. **Copy this folder** into your workspace (a space, a repo, wherever your team keeps files) and rename it for your project.
 2. **Open it** in [Palette Desktop](https://palette.team) (best) — or any coding agent (Claude Code, Cursor, Codex, Gemini CLI, …).
 3. **Say "set me up"** (or run `/onboard`). The agent notices the OS is still a sample and walks you through it — you won't fill files by hand.
 4. **Give it something to work from** (least effort first):

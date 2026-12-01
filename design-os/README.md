@@ -1,5 +1,7 @@
 # Design OS
 
+> Design OS is one of Palette's company brain templates. The latest version is in [`spaces/design`](https://github.com/usepalette/palette-desktop-templates/tree/main/spaces/design). [All the templates](https://github.com/usepalette/palette-desktop-templates#readme) are listed in the catalog.
+
 A design space for your workspace: one folder of markdown for how your team thinks about design,
 the calls it has settled, how the work is done, and what the design system is, with a folder
 for each exploration.

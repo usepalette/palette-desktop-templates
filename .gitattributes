@@ -1,0 +1,3 @@
+# Count the templates as Markdown, the format they are written in.
+*.md linguist-detectable
+*.html linguist-detectable=false

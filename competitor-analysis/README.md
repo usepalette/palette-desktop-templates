@@ -1,5 +1,7 @@
 # Competitor Analysis
 
+> Competitor Analysis is one of Palette's company brain templates. Its page is [Competitor Analysis on palette.team](https://palette.team/marketplace/competitor-analysis). [All the templates](https://github.com/usepalette/palette-desktop-templates#readme) are listed in the catalog.
+
 Track a changing market with a shared landscape, consistent competitor
 profiles, sourced research, and a repeatable way to add or refresh companies.
 
